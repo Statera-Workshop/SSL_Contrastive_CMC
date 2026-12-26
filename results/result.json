@@ -1,0 +1,17 @@
+{
+ "name": "sslb_cmc",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "probe not above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.7677,
+ "chance": 0.773,
+ "first10_loss": 1.18563,
+ "last10_loss": 0.00258,
+ "gpu_h": 0.14,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 10:00",
+ "notes": "CMC (Tian et al. 2020): two encoders on two views - intensity and Sobel gradient magnitude (Workshop substitute for the Lab L / ab split of colour images, the crops are grayscale), cross-view InfoNCE; probe on the intensity encoder; 4000 steps x 128 crops; seed 777"
+}
